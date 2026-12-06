@@ -54,20 +54,20 @@ Each book picks one doorway into AI, so you can go from *"What is AI?"* to *"I c
 | 2 | 📘 **AI Glossary Simplified** | Key AI terms and jargon decoded in plain language | [📖 Open PDF](https://srinipusuluri.github.io/ai_books/AIGlossary_Simplified_Pusuluri.pdf) |
 | 3 | 🐍 **Python Simplified** | The programming language of AI, learned step by step | [📖 Open PDF](https://srinipusuluri.github.io/ai_books/Python_Simplified_Pusuluri.pdf) |
 | 4 | 🟦 **TypeScript Simplified** | Typed JavaScript for building reliable AI-powered apps | [📖 Open PDF](https://srinipusuluri.github.io/ai_books/TypeScript_Simplified_Pusuluri.pdf) |
-| 5 | 💬 **LLMs Simplified** | How large language models work: tokens, training, and prompting made approachable | [📖 Open PDF](https://srinipusuluri.github.io/ai_books/LLMs_Simplified_Pusuluri.pdf) |
-| 6 | 🔎 **RAG Simplified** | How AI looks things up: retrieval-augmented generation made approachable | [📖 Open PDF](https://srinipusuluri.github.io/ai_books/RAG_Simplified_Pusuluri.pdf) |
-| 7 | 🔌 **MCP Simplified** | Model Context Protocol: how AI connects to tools and data | [📖 Open PDF](https://srinipusuluri.github.io/ai_books/MCP_Simplified_Pusuluri.pdf) |
-| 8 | 🕹️ **AI Agents Simplified** | AI that plans, uses tools, and gets tasks done on its own | [📖 Open PDF](https://srinipusuluri.github.io/ai_books/AIAgents_Simplified_Pusuluri.pdf) |
-| 9 | 🦜 **LangChain Simplified** | Building AI apps by chaining models, prompts, and tools together | [📖 Open PDF](https://srinipusuluri.github.io/ai_books/LangChain_Simplified_Pusuluri.pdf) |
-| 10 | 🧠 **Claude Simplified** | Working with Claude, Anthropic's AI assistant, step by step | [📖 Open PDF](https://srinipusuluri.github.io/ai_books/Claude_Simplified_Pusuluri.pdf) |
-| 11 | ☁️ **AWS Simplified** | Cloud and AI services on Amazon Web Services, made approachable | [📖 Open PDF](https://srinipusuluri.github.io/ai_books/AWS_Simplified_Pusuluri.pdf) |
-| 12 | ⚡ **Salesforce AI Simplified** | AI inside Salesforce and CRM, explained clearly | [📖 Open PDF](https://srinipusuluri.github.io/ai_books/SalesforceAI_Simplified_Pusuluri.pdf) |
-| 13 | 🔁 **AI/ML/LLM Ops Simplified** | Taking AI from notebook to production: deploying, monitoring, and operating ML and LLM systems | [📖 Open PDF](https://srinipusuluri.github.io/ai_books/AI_ML_LLM_Ops_Simplified_Pusuluripdf.pdf) |
-| 14 | 🎯 **AI Engineer Interview Simplified** | Master all the topics above and you're ready to become an AI engineer: interview questions and answers that tie it together | [📖 Open PDF](https://srinipusuluri.github.io/ai_books/AIEngineer_Interview_Simplified_Pusuluri.pdf) |
-| 15 | 🗺️ **AI Landscape Simplified** | A big-picture map of the AI world: the key areas, tools, and players and how they fit together | [📖 Open PDF](https://srinipusuluri.github.io/ai_books/AI_Landscape_Simplified_Pusuluri.pdf) |
-| 16 | 🚀 **AWS Lambda AI Deployment Simplified** | Deploy a real AI web app to AWS Lambda: Docker or zip, public link, architecture, commands and embedding | [📖 Open PDF](https://srinipusuluri.github.io/ai_books/AWS_Lambda_AI_Deployment_Simplified_Pusuluri.pdf) |
-| 17 | 📈 **ML Simplified** | How machine learning works with a house-price example: weights and bias, overfitting and underfitting, all the major classic algorithms, ensembles and regularization | [📖 Open PDF](https://srinipusuluri.github.io/ai_books/ML_Simplified_Pusuluri.pdf) |
-| 18 | 🧬 **Deep Learning Simplified** | How neural networks learn: neurons, backpropagation, overfitting, CNNs, RNNs, LSTMs, attention, transformers and generative models, with tested PyTorch demos | [📖 Open PDF](https://srinipusuluri.github.io/ai_books/DeepLearning_Simplified_Pusuluri.pdf) |
+| 5 | 📈 **ML Simplified** | How machine learning works with a house-price example: weights and bias, overfitting and underfitting, all the major classic algorithms, ensembles and regularization | [📖 Open PDF](https://srinipusuluri.github.io/ai_books/ML_Simplified_Pusuluri.pdf) |
+| 6 | 🧬 **Deep Learning Simplified** | How neural networks learn: neurons, backpropagation, overfitting, CNNs, RNNs, LSTMs, attention, transformers and generative models, with tested PyTorch demos | [📖 Open PDF](https://srinipusuluri.github.io/ai_books/DeepLearning_Simplified_Pusuluri.pdf) |
+| 7 | 💬 **LLMs Simplified** | How large language models work: tokens, training, and prompting made approachable | [📖 Open PDF](https://srinipusuluri.github.io/ai_books/LLMs_Simplified_Pusuluri.pdf) |
+| 8 | 🔎 **RAG Simplified** | How AI looks things up: retrieval-augmented generation made approachable | [📖 Open PDF](https://srinipusuluri.github.io/ai_books/RAG_Simplified_Pusuluri.pdf) |
+| 9 | 🔌 **MCP Simplified** | Model Context Protocol: how AI connects to tools and data | [📖 Open PDF](https://srinipusuluri.github.io/ai_books/MCP_Simplified_Pusuluri.pdf) |
+| 10 | 🕹️ **AI Agents Simplified** | AI that plans, uses tools, and gets tasks done on its own | [📖 Open PDF](https://srinipusuluri.github.io/ai_books/AIAgents_Simplified_Pusuluri.pdf) |
+| 11 | 🦜 **LangChain Simplified** | Building AI apps by chaining models, prompts, and tools together | [📖 Open PDF](https://srinipusuluri.github.io/ai_books/LangChain_Simplified_Pusuluri.pdf) |
+| 12 | 🧠 **Claude Simplified** | Working with Claude, Anthropic's AI assistant, step by step | [📖 Open PDF](https://srinipusuluri.github.io/ai_books/Claude_Simplified_Pusuluri.pdf) |
+| 13 | ☁️ **AWS Simplified** | Cloud and AI services on Amazon Web Services, made approachable | [📖 Open PDF](https://srinipusuluri.github.io/ai_books/AWS_Simplified_Pusuluri.pdf) |
+| 14 | ⚡ **Salesforce AI Simplified** | AI inside Salesforce and CRM, explained clearly | [📖 Open PDF](https://srinipusuluri.github.io/ai_books/SalesforceAI_Simplified_Pusuluri.pdf) |
+| 15 | 🔁 **AI/ML/LLM Ops Simplified** | Taking AI from notebook to production: deploying, monitoring, and operating ML and LLM systems | [📖 Open PDF](https://srinipusuluri.github.io/ai_books/AI_ML_LLM_Ops_Simplified_Pusuluripdf.pdf) |
+| 16 | 🎯 **AI Engineer Interview Simplified** | Master all the topics above and you're ready to become an AI engineer: interview questions and answers that tie it together | [📖 Open PDF](https://srinipusuluri.github.io/ai_books/AIEngineer_Interview_Simplified_Pusuluri.pdf) |
+| 17 | 🗺️ **AI Landscape Simplified** | A big-picture map of the AI world: the key areas, tools, and players and how they fit together | [📖 Open PDF](https://srinipusuluri.github.io/ai_books/AI_Landscape_Simplified_Pusuluri.pdf) |
+| 18 | 🚀 **AWS Lambda AI Deployment Simplified** | Deploy a real AI web app to AWS Lambda: Docker or zip, public link, architecture, commands and embedding | [📖 Open PDF](https://srinipusuluri.github.io/ai_books/AWS_Lambda_AI_Deployment_Simplified_Pusuluri.pdf) |
 
 </div>
 
@@ -77,6 +77,8 @@ Each book picks one doorway into AI, so you can go from *"What is AI?"* to *"I c
 - 📘 AI Glossary Simplified: https://srinipusuluri.github.io/ai_books/AIGlossary_Simplified_Pusuluri.pdf
 - 🐍 Python Simplified: https://srinipusuluri.github.io/ai_books/Python_Simplified_Pusuluri.pdf
 - 🟦 TypeScript Simplified: https://srinipusuluri.github.io/ai_books/TypeScript_Simplified_Pusuluri.pdf
+- 📈 ML Simplified: https://srinipusuluri.github.io/ai_books/ML_Simplified_Pusuluri.pdf
+- 🧬 Deep Learning Simplified: https://srinipusuluri.github.io/ai_books/DeepLearning_Simplified_Pusuluri.pdf
 - 💬 LLMs Simplified: https://srinipusuluri.github.io/ai_books/LLMs_Simplified_Pusuluri.pdf
 - 🔎 RAG Simplified: https://srinipusuluri.github.io/ai_books/RAG_Simplified_Pusuluri.pdf
 - 🔌 MCP Simplified: https://srinipusuluri.github.io/ai_books/MCP_Simplified_Pusuluri.pdf
@@ -89,8 +91,6 @@ Each book picks one doorway into AI, so you can go from *"What is AI?"* to *"I c
 - 🎯 AI Engineer Interview Simplified: https://srinipusuluri.github.io/ai_books/AIEngineer_Interview_Simplified_Pusuluri.pdf
 - 🗺️ AI Landscape Simplified: https://srinipusuluri.github.io/ai_books/AI_Landscape_Simplified_Pusuluri.pdf
 - 🚀 AWS Lambda AI Deployment Simplified: https://srinipusuluri.github.io/ai_books/AWS_Lambda_AI_Deployment_Simplified_Pusuluri.pdf
-- 📈 ML Simplified: https://srinipusuluri.github.io/ai_books/ML_Simplified_Pusuluri.pdf
-- 🧬 Deep Learning Simplified: https://srinipusuluri.github.io/ai_books/DeepLearning_Simplified_Pusuluri.pdf
 
 ---
 

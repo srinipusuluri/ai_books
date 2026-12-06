@@ -67,6 +67,7 @@ Each book picks one doorway into AI, so you can go from *"What is AI?"* to *"I c
 | 15 | 🗺️ **AI Landscape Simplified** | A big-picture map of the AI world: the key areas, tools, and players and how they fit together | [📖 Open PDF](https://srinipusuluri.github.io/ai_books/AI_Landscape_Simplified_Pusuluri.pdf) |
 | 16 | 🚀 **AWS Lambda AI Deployment Simplified** | Deploy a real AI web app to AWS Lambda: Docker or zip, public link, architecture, commands and embedding | [📖 Open PDF](https://srinipusuluri.github.io/ai_books/AWS_Lambda_AI_Deployment_Simplified_Pusuluri.pdf) |
 | 17 | 📈 **ML Simplified** | How machine learning works with a house-price example: weights and bias, overfitting and underfitting, all the major classic algorithms, ensembles and regularization | [📖 Open PDF](https://srinipusuluri.github.io/ai_books/ML_Simplified_Pusuluri.pdf) |
+| 18 | 🧬 **Deep Learning Simplified** | How neural networks learn: neurons, backpropagation, overfitting, CNNs, RNNs, LSTMs, attention, transformers and generative models, with tested PyTorch demos | [📖 Open PDF](https://srinipusuluri.github.io/ai_books/DeepLearning_Simplified_Pusuluri.pdf) |
 
 </div>
 
@@ -89,6 +90,7 @@ Each book picks one doorway into AI, so you can go from *"What is AI?"* to *"I c
 - 🗺️ AI Landscape Simplified: https://srinipusuluri.github.io/ai_books/AI_Landscape_Simplified_Pusuluri.pdf
 - 🚀 AWS Lambda AI Deployment Simplified: https://srinipusuluri.github.io/ai_books/AWS_Lambda_AI_Deployment_Simplified_Pusuluri.pdf
 - 📈 ML Simplified: https://srinipusuluri.github.io/ai_books/ML_Simplified_Pusuluri.pdf
+- 🧬 Deep Learning Simplified: https://srinipusuluri.github.io/ai_books/DeepLearning_Simplified_Pusuluri.pdf
 
 ---
 

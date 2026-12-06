@@ -71,6 +71,22 @@ Each book picks one doorway into AI, so you can go from *"What is AI?"* to *"I c
 
 </div>
 
+## 🔬 R&D White Papers
+
+Deeper reading from my research and development work.
+
+<div align="center">
+
+| # | White Paper | Read Now |
+|:-:|:------------|:--------:|
+| 1 | 🌊 **Agent Streaming Whitepaper** | [📄 Open PDF](https://srinipusuluri.github.io/ai_books/rnd_agent_streaming_whitepaper.pdf) |
+| 2 | 📊 **AI Eval Metrics (arXiv)** | [📄 Open PDF](https://srinipusuluri.github.io/ai_books/rnd_ai_eval_metrics_arxiv.pdf) |
+| 3 | 🚪 **LLM Gateway Paper** | [📄 Open PDF](https://srinipusuluri.github.io/ai_books/rnd_llm_gateway_paper.pdf) |
+| 4 | 🔌 **MCP Whitepaper** | [📄 Open PDF](https://srinipusuluri.github.io/ai_books/rnd_mcp-whitepaper.pdf) |
+| 5 | 🔎 **RAG Whitepaper** | [📄 Open PDF](https://srinipusuluri.github.io/ai_books/rnd_rag-whitepaper.pdf) |
+
+</div>
+
 **Direct links**
 
 - 🤖 AI Simplified: https://srinipusuluri.github.io/ai_books/AI_Simplified_Pusuluri.pdf
